@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/css-sprite-generator/sw.js', { scope: '/css-sprite-generator/' })})}
